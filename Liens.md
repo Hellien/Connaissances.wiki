@@ -1,5 +1,4 @@
 **Wikis perso**
-* Devine Lu Linvega: [https://wiki.xxiivv.com/#home](https://wiki.xxiivv.com/#home)
-* Gwern: http://gwern.net
+* Devine Lu Linvega: https://wiki.xxiivv.com/#home
 * Bayles Shanks: http://bayleshanks.com
 * Nikita Voloboev: https://wiki.nikitavoloboev.xyz

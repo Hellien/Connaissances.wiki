@@ -10,3 +10,4 @@
 
 **Blogs**
 * Lesswrong: https://www.lesswrong.com/
+* Library of Scott Alexandria: https://nothingismere.com/2015/09/12/library-of-scott-alexandria/

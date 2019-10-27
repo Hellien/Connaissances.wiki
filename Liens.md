@@ -3,6 +3,7 @@
 * Bayles Shanks: http://bayleshanks.com
 * Nikita Voloboev: https://wiki.nikitavoloboev.xyz
 * Brendx: https://ltkmn.gitbook.io/brendex/
+* Leon Bambrick: https://til.secretgeek.net/
 
 **Podcast**
 * Philosophize this: http://philosophizethis.org/

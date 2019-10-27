@@ -16,3 +16,4 @@ Pour moi l'art est tout simplement la recherche de l'universel dans le particuli
 
 **Cuisine**
 * Apprendre à cuisiner les choses que tu consommes le plus souvent en premier.
+* Grim grains: https://grimgrains.com/#home

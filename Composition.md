@@ -1,13 +1,14 @@
-# Dessin
-Understanding composition:
-1 - FOCAL ELEMENT : Something that the viewer is drawn to immediately. Ce qui attire l'oeil immédiatement.
-    1.1 - High contrast
-          - Texture
-          - Colors (by itself)
-          - Color temperature
-          - Numbers
-          - Silouhette
-    1.2 - Saturation
+**Understanding composition:**
+* 1 - FOCAL ELEMENT : Something that the viewer is drawn to immediately. Ce qui attire l'oeil immédiatement.
+    * 1.1 
+          *  High contrast
+          * - Texture
+          * - Colors (by itself)
+          * - Color temperature
+          * - Numbers
+          * - Silouhette
+
+    * 1.2 - Saturation
           - Colors
           - Tones
     1.3 - Camera focus

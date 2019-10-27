@@ -5,4 +5,4 @@
 * Brendx: https://ltkmn.gitbook.io/brendex/
 
 **Podcast**
-Philosophize this: http://philosophizethis.org/
+* Philosophize this: http://philosophizethis.org/

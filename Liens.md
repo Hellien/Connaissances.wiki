@@ -6,3 +6,6 @@
 
 **Podcast**
 * Philosophize this: http://philosophizethis.org/
+
+**Blogs**
+* Lesswrong: https://www.lesswrong.com/

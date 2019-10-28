@@ -8,7 +8,7 @@
 * [Nutrition](https://github.com/Hellien/Connaissances/wiki/Nutrition)
 * [Vie privée](https://github.com/Hellien/Connaissances/wiki/Vie-priv%C3%A9e)
 * [Spiritualité](https://github.com/Hellien/Connaissances/wiki/Spiritualit%C3%A9)
-* []
+* [Ascétisme](https://github.com/Hellien/Connaissances/wiki/Asc%C3%A9tisme)
 * []
 * []
 * []

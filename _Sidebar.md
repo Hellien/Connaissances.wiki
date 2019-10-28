@@ -13,7 +13,7 @@
 * [Vision](https://github.com/Hellien/Connaissances/wiki/Vision)
 
 **ÉDUCATION**
-* [Apprentissage]
+* [Apprentissage](https://github.com/Hellien/Connaissances/wiki/Apprentissage)
 
 **TRAVAIL**
 

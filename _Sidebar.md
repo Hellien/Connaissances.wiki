@@ -37,6 +37,7 @@
 * [Média Sociaux](https://github.com/Hellien/Connaissances/wiki/M%C3%A9dia-sociaux)
 
 **ARTS**
+* [Dessin / Penture](https://github.com/Hellien/Connaissances/wiki/Dessin-Peinture)
 
 **INTÉRÊTS**
 

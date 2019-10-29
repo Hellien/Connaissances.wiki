@@ -51,6 +51,6 @@
 * [Chalet](https://github.com/Hellien/Connaissances/wiki/Chalet)
 * [Alchimie](https://github.com/Hellien/Connaissances/wiki/Alchimie)
 * [Lexique](https://github.com/Hellien/Connaissances/wiki/Lexique)
-* [Liens]
+* [Liens](https://github.com/Hellien/Connaissances/wiki/Liens)
 
 

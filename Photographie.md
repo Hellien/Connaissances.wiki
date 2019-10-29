@@ -2,8 +2,10 @@
 
 ## Équipements
 
-* Appareil digital : Sony a6000
-* Appareil argentique : 
+* Appareil digital : 
+  * Sony a6000
+* Appareil argentique :
+  * Minolta SR-202
 
 * Lentilles : 
   * Voigtlander 28mm f2.0

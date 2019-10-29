@@ -19,9 +19,9 @@
 * [Finance](https://github.com/Hellien/Connaissances/wiki/Finance)
 * [Résolution de problèmes](https://github.com/Hellien/Connaissances/wiki/R%C3%A9solution-de-probl%C3%A8mes)
 * [Biais cognitifs](https://github.com/Hellien/Connaissances/wiki/Biais-cognitifs)
-* [Efficacité et productivité](https://github.com/Hellien/Connaissances/wiki/Efficacit%C3%A9-et-productivit%C3%A9)
 
 **TRAVAIL**
+* [Efficacité et productivité](https://github.com/Hellien/Connaissances/wiki/Efficacit%C3%A9-et-productivit%C3%A9)
 * [Documentation](https://github.com/Hellien/Connaissances/wiki/Documentation)
 * []
 * []

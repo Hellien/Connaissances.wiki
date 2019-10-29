@@ -49,7 +49,7 @@
 * [Arbres](https://github.com/Hellien/Connaissances/wiki/Arbres)
 * [Plantes forestières](https://github.com/Hellien/Connaissances/wiki/Plantes-foresti%C3%A8res)
 * [Chalet](https://github.com/Hellien/Connaissances/wiki/Chalet)
-* [Alchimie](
+* [Alchimie](https://github.com/Hellien/Connaissances/wiki/Alchimie)
 * [Lexique](
 
 **ESSAIS**

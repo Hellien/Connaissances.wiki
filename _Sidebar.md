@@ -47,7 +47,7 @@
 
 **INTÉRÊTS**
 * [Arbres](https://github.com/Hellien/Connaissances/wiki/Arbres)
-* [Plantes forestières](
+* [Plantes forestières](https://github.com/Hellien/Connaissances/wiki/Plantes-foresti%C3%A8res)
 * [Chalet](
 * [Alchimie](
 * [Lexique](

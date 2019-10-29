@@ -37,7 +37,7 @@
 * [Média Sociaux](https://github.com/Hellien/Connaissances/wiki/M%C3%A9dia-sociaux)
 
 **ARTS**
-* [Dessin / Penture](https://github.com/Hellien/Connaissances/wiki/Dessin-Peinture)
+* [Dessin / Peinture](https://github.com/Hellien/Connaissances/wiki/Dessin-Peinture)
 * [Design](https://github.com/Hellien/Connaissances/wiki/Design)
 * [Composition](https://github.com/Hellien/Connaissances/wiki/Composition)
 * [Écriture](https://github.com/Hellien/Connaissances/wiki/%C3%89criture)

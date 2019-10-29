@@ -1,6 +1,7 @@
-**Understanding composition:**
+# Understanding composition
 
-  **1.0 - FOCAL ELEMENT** : Something that the viewer is drawn to immediately. Ce qui attire l'oeil immédiatement.
+##   **1.0 - FOCAL ELEMENT**
+Something that the viewer is drawn to immediately. Ce qui attire l'oeil immédiatement.
 
   1.1 High contrast:
 
@@ -30,7 +31,8 @@
         * Repetition, rythm
 
           
-  **2.0 - STRUCTURE** : The organization of elements based on a rules.
+##   **2.0 - STRUCTURE**
+The organization of elements based on a rules.
 
   2.1 - Rule of thirds
 
@@ -43,7 +45,8 @@
   2.5 - Full frame. (Zoom into the subject).
 
     
-  **3.0 - BALANCE** : Ensuring that the visual "weight" on the image is balanced.
+##   **3.0 - BALANCE**
+Ensuring that the visual "weight" on the image is balanced.
 
   3.1 - Size, proportion
 
@@ -57,7 +60,7 @@
 
 --------------------------------------------------------------------------------------------------------
 
-**Du général au détails**:
+## **Du général au détails**
 
 * 1 - Établir: Foreground - Midground - Background
 *   2 - Distinguer clairement leur tonalité.

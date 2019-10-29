@@ -30,6 +30,7 @@
 * [Outils](https://github.com/Hellien/Connaissances/wiki/Outils)
 
 **SOCIAL**
+* [Amis](https://github.com/Hellien/Connaissances/wiki/Amis)
 
 **ARTS**
 

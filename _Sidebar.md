@@ -40,7 +40,7 @@
 * [Dessin / Penture](https://github.com/Hellien/Connaissances/wiki/Dessin-Peinture)
 * [Design](https://github.com/Hellien/Connaissances/wiki/Design)
 * [Composition](https://github.com/Hellien/Connaissances/wiki/Composition)
-* [Écriture]
+* [Écriture](https://github.com/Hellien/Connaissances/wiki/%C3%89criture)
 * [Musique]
 * [Photographie]
 * [Cuisine]

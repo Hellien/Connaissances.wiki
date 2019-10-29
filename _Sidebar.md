@@ -38,6 +38,7 @@
 
 **ARTS**
 * [Dessin / Penture](https://github.com/Hellien/Connaissances/wiki/Dessin-Peinture)
+* [Design](https://github.com/Hellien/Connaissances/wiki/Design)
 
 **INTÉRÊTS**
 

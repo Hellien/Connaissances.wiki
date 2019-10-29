@@ -24,7 +24,7 @@
 * [Efficacité et productivité](https://github.com/Hellien/Connaissances/wiki/Efficacit%C3%A9-et-productivit%C3%A9)
 * [Documentation](https://github.com/Hellien/Connaissances/wiki/Documentation)
 * [Décisions](https://github.com/Hellien/Connaissances/wiki/D%C3%A9cisions)
-* []
+* [Créativité](https://github.com/Hellien/Connaissances/wiki/Cr%C3%A9ativit%C3%A9)
 * []
 * []
 * []

@@ -18,7 +18,7 @@
 * [Lecture](https://github.com/Hellien/Connaissances/wiki/Lecture)
 * [Finance](https://github.com/Hellien/Connaissances/wiki/Finance)
 * [Résolution de problèmes](https://github.com/Hellien/Connaissances/wiki/R%C3%A9solution-de-probl%C3%A8mes)
-* [Biais cognitifs](
+* [Biais cognitifs](https://github.com/Hellien/Connaissances/wiki/Biais-cognitifs)
 
 **TRAVAIL**
 

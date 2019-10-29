@@ -42,6 +42,7 @@
 * [Composition](https://github.com/Hellien/Connaissances/wiki/Composition)
 * [Écriture](https://github.com/Hellien/Connaissances/wiki/%C3%89criture)
 * [Musique](https://github.com/Hellien/Connaissances/wiki/Musique)
+* [Cinéma](https://github.com/Hellien/Connaissances/wiki/Cin%C3%A9ma)
 * [Photographie](https://github.com/Hellien/Connaissances/wiki/Photographie)
 * [Cuisine](https://github.com/Hellien/Connaissances/wiki/Cuisine)
 

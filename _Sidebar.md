@@ -43,9 +43,14 @@
 * [Écriture](https://github.com/Hellien/Connaissances/wiki/%C3%89criture)
 * [Musique](https://github.com/Hellien/Connaissances/wiki/Musique)
 * [Photographie](https://github.com/Hellien/Connaissances/wiki/Photographie)
-* [Cuisine]
+* [Cuisine](https://github.com/Hellien/Connaissances/wiki/Cuisine)
 
 **INTÉRÊTS**
+* [Arbres](
+* [Plantes forestières](
+* [Chalet](
+* [Alchimie](
+* [Lexique](
 
 **ESSAIS**
 

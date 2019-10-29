@@ -16,6 +16,7 @@
 * [Apprentissage](https://github.com/Hellien/Connaissances/wiki/Apprentissage)
 * [Focus et attention](https://github.com/Hellien/Connaissances/wiki/Focus-et-Attention)
 * [Lecture](https://github.com/Hellien/Connaissances/wiki/Lecture)
+* [Finance](https://github.com/Hellien/Connaissances/wiki/Finance)
 
 **TRAVAIL**
 

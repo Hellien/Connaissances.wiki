@@ -50,10 +50,7 @@
 * [Plantes forestières](https://github.com/Hellien/Connaissances/wiki/Plantes-foresti%C3%A8res)
 * [Chalet](https://github.com/Hellien/Connaissances/wiki/Chalet)
 * [Alchimie](https://github.com/Hellien/Connaissances/wiki/Alchimie)
-* [Lexique](
-
-**ESSAIS**
-
-**LIENS**
+* [Lexique](https://github.com/Hellien/Connaissances/wiki/Lexique)
+* [Liens]
 
 

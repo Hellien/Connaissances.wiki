@@ -46,7 +46,7 @@
 * [Cuisine](https://github.com/Hellien/Connaissances/wiki/Cuisine)
 
 **INTÉRÊTS**
-* [Arbres](
+* [Arbres](https://github.com/Hellien/Connaissances/wiki/Arbres)
 * [Plantes forestières](
 * [Chalet](
 * [Alchimie](

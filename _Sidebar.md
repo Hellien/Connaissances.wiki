@@ -30,7 +30,7 @@
 * [Outils](https://github.com/Hellien/Connaissances/wiki/Outils)
 
 **SOCIAL**
-* [Amis](https://github.com/Hellien/Connaissances/wiki/Amis)
+* [Famille et amis](https://github.com/Hellien/Connaissances/wiki/Famille-et-amis)
 
 **ARTS**
 

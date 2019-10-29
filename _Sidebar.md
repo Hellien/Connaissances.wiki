@@ -26,7 +26,7 @@
 * [Décisions](https://github.com/Hellien/Connaissances/wiki/D%C3%A9cisions)
 * [Créativité](https://github.com/Hellien/Connaissances/wiki/Cr%C3%A9ativit%C3%A9)
 * [Questionnement](https://github.com/Hellien/Connaissances/wiki/Questionnement)
-* []
+* [Journal](https://github.com/Hellien/Connaissances/wiki/Journal)
 * []
 
 **SOCIAL**
